@@ -1,0 +1,6 @@
+{
+  "name": "Python HTTP Server Scratch",
+  "description": "A custom-built HTTP server and REST API using Python sockets and threading, without any frameworks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
